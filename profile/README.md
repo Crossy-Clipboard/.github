@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-Welcome to Crossy Clipboard's GitHub Org. Currently, all repositories are *private* and *WIP*s. 
+CrossyClip is a personal, cross-platform clipboard for Windows, macOS, Linux, iOS, Android, and the web. 
 
-We are now in early beta! Join us over at https://crossyclip.com.
-
-See you around!
+https://crossyclip.com
